@@ -16,9 +16,13 @@ nvm use latest
 
 ## NPM
 
+Update NPM to latest
+
 `npm install -g npm@latest`
 
 ## Azure Static Web Apps CLI
+
+Install latest Static Web App CLI
 
 ```
 npm install -g @azure/static-web-apps-cli
