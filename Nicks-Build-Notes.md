@@ -18,6 +18,12 @@ nvm use latest
 
 `npm install -g npm@latest`
 
+## Azure Static Web Apps CLI
+
+```
+npm install -g @azure/static-web-apps-cli
+```
+
 ## Winget
 
 ```
@@ -38,3 +44,9 @@ winget upgrade Microsoft.Azd
 ```
 npm install react@latest react-dom@latest
 ```
+
+
+# Refernces
+
+- [Quickstart: Building your first static site with the Azure Static Web Apps | Microsoft Learn](https://learn.microsoft.com/en-us/azure/static-web-apps/getting-started?tabs=vanilla-javascript)
+- [Azure Static Web Apps - Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurestaticwebapps)
